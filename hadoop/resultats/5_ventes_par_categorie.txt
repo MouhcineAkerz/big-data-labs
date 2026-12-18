@@ -1,0 +1,17 @@
+Baby	992.51
+Books	1018.60
+CDs	575.33
+Cameras	1613.35
+Children's Clothing	611.74
+Computers	469.70
+Consumer Electronics	837.69
+Crafts	110.61
+DVDs	648.51
+Garden	140.75
+Men's Clothing	848.56
+Music	625.59
+Pet Supplies	493.51
+Sporting Goods	818.42
+Toys	319.72
+Video Games	93.01
+Women's Clothing	1042.22

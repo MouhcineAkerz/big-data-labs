@@ -1,0 +1,6 @@
+Found 5 items
+drwxr-xr-x   - root supergroup          0 2026-10-15 16:09 /mon_premier_tp/joboutput
+drwxr-xr-x   - root supergroup          0 2026-10-15 16:14 /mon_premier_tp/joboutput_categories
+drwxr-xr-x   - root supergroup          0 2026-10-15 16:16 /mon_premier_tp/joboutput_max
+-rw-r--r--   1 root supergroup       2501 2026-10-15 15:33 /mon_premier_tp/purchases.txt
+drwxr-xr-x   - root supergroup          0 2026-10-15 15:27 /mon_premier_tp/resultats

@@ -1,0 +1,37 @@
+Anchorage	298.86
+Aurora	117.81
+Austin	469.63
+Boston	418.94
+Buffalo	483.82
+Chandler	414.08
+Chicago	31.08
+Corpus Christi	25.38
+Fort Wayne	370.55
+Fort Worth	213.88
+Fremont	222.61
+Fresno	466.64
+Greensboro	290.82
+Honolulu	345.18
+Houston	309.16
+Indianapolis	135.96
+Las Vegas	93.39
+Lincoln	136.90
+Madison	16.78
+Minneapolis	182.05
+New York	296.80
+Newark	39.75
+Norfolk	189.01
+Omaha	255.68
+Philadelphia	351.31
+Pittsburgh	493.51
+Portland	108.69
+Reno	88.25
+Riverside	252.88
+San Bernardino	170.20
+San Diego	66.08
+San Francisco	260.65
+San Jose	215.82
+Spokane	287.65
+Stockton	247.18
+Tulsa	205.06
+Virginia Beach	376.11

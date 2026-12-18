@@ -1,0 +1,17 @@
+Austin	849.23
+Boston	418.94
+Buffalo	483.82
+Corpus Christi	25.38
+Fort Worth	367.45
+Greensboro	290.82
+Houston	309.16
+Las Vegas	53.26
+Lincoln	136.90
+New York	296.80
+Newark	39.75
+Omaha	235.63
+Pittsburgh	493.51
+San Diego	66.08
+San Francisco	260.65
+San Jose	429.87
+Stockton	247.18
