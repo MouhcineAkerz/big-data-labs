@@ -1,0 +1,66 @@
+
+
+networks:
+  hadoop-net:
+    driver: bridge
+
+volumes:
+  namenode-data:
+  datanode-data:
+
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    restart: unless-stopped
+    environment:
+      - CLUSTER_NAME=lab-hadoop
+    env_file: ./config/hadoop.env
+    ports:
+      - "9870:9870"
+      - "8020:8020"
+    volumes:
+      - namenode-data:/hadoop/dfs/name
+    networks: [hadoop-net]
+    mem_limit: 1g
+
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    restart: unless-stopped
+    env_file: ./config/hadoop.env
+    environment:
+      - SERVICE_PRECONDITION=namenode:9870
+    ports:
+      - "9864:9864"
+    volumes:
+      - datanode-data:/hadoop/dfs/data
+    networks: [hadoop-net]
+    depends_on: [namenode]
+    mem_limit: 1g
+
+  resourcemanager:
+    image: bde2020/hadoop-resourcemanager:2.0.0-hadoop3.2.1-java8
+    container_name: resourcemanager
+    restart: unless-stopped
+    env_file: ./config/hadoop.env
+    environment:
+      - SERVICE_PRECONDITION=namenode:9870 datanode:9864
+    ports:
+      - "8088:8088"
+    networks: [hadoop-net]
+    depends_on: [namenode, datanode]
+    mem_limit: 1g
+
+  nodemanager:
+    image: bde2020/hadoop-nodemanager:2.0.0-hadoop3.2.1-java8
+    container_name: nodemanager
+    restart: unless-stopped
+    env_file: ./config/hadoop.env
+    environment:
+      - SERVICE_PRECONDITION=namenode:9870 datanode:9864 resourcemanager:8088
+    ports:
+      - "8042:8042"
+    networks: [hadoop-net]
+    depends_on: [resourcemanager]
+    mem_limit: 1g
